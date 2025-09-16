@@ -1,0 +1,19 @@
+Defines a base class Person with name and age properties.
+
+Person has a method displayInfo() that returns formatted details.
+
+Student class extends Person, adding a course property.
+
+Student overrides displayInfo() to include course details.
+
+Teacher class extends Person, adding a subject property.
+
+Teacher also overrides displayInfo() to include subject details.
+
+Demonstrates inheritance and method overriding in JavaScript classes.
+
+In the App component, a Student instance (Rohith, 20, CS) is created.
+
+A Teacher instance (Kasi, 45, Mathematics) is also created.
+
+The UI renders both objects’ info inside a styled React functional component.
